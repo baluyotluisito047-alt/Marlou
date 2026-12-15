@@ -86,7 +86,7 @@ CCNPSkillsNow: Etherchannel with LinkAggregationControlProtocol:
 WARNING: THREE CABLES IS BETTER THAN ONE!
 @taas/BABA: (Line 88- 94 Paste on COREtaas & COREbaba)
 config t
-Int Range fa0/10-22
+Int Range fa0/10-12
  channel-group 1 mode active
  channel-protocol Lacp
  do sh etherchannel summary
@@ -169,10 +169,10 @@ config t
 ip routing
 ip dhcp pool CAMERA6
 host 10.22.50.6 255.255.255.0
-client-identifier 001a.070a.c334
+client-identifier 001a.0709.be64
 ip dhcp pool CAMERA8
 host 10.22.50.8 255.255.255.0
-client-identifier 001a.0708.6f17
+client-identifier 001a.0708.6f5b
 end
 show ip dhcp binding
 
@@ -262,7 +262,7 @@ voice register dn 10
  allow watch
 !
 voice register pool 1
- id mac 00bc.60bf.47c6
+ id mac dcf7.19d8.9622
  number 1 dn 1
  number 2 dn 2
  number 3 dn 3
@@ -274,7 +274,7 @@ voice register pool 1
  type 8851
 !
 voice register pool 2
- id mac dcf7.19d9.b574
+ id mac 6c5e.3bf2.1602
  number 1 dn 6
  number 2 dn 8
  number 3 dn 9
@@ -317,10 +317,10 @@ conf t
   destination-pattern 21..
   session target ipv4:10.21.100.8
   codec g711ULAW
- dial-peer voice 22 Voip
-  destination-pattern 22..
-  session target ipv4:10.22.100.8
-  codec g711ULAW
+ !dial-peer voice 22 Voip
+  !destination-pattern 22..
+  !session target ipv4:10.22.100.8
+  !codec g711ULAW
  dial-peer voice 31 Voip
   destination-pattern 31..
   session target ipv4:10.31.100.8
