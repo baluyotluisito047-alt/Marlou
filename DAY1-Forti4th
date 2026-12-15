@@ -74,7 +74,7 @@ WARNING: IF YOU SEE AMBER/ORANGE= NEEDS FIXING!!!
 Trunk Ports: switch to switch:
 TAAS/BABA: (Line 76-83 Paste on COREtaas & COREbaba)
 config t
-Int Range fa0/10-22
+Int Range fa0/10-12
  ! shutdown
  no shutdown
  switchport trunk Encap Dot1Q
